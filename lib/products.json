@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "barcode": "8901058851230",
+    "name": "Parle-G Biscuits",
+    "price": 10,
+    "gstRate": 5,
+    "hsnCode": "1905",
+    "unit": "pcs"
+  },
+  {
+    "id": "2",
+    "barcode": "8901063155719",
+    "name": "Maggi 2-Minute Noodles",
+    "price": 14,
+    "gstRate": 5,
+    "hsnCode": "1902",
+    "unit": "pkt"
+  },
+  {
+    "id": "3",
+    "barcode": "8901030861094",
+    "name": "Amul Butter (100g)",
+    "price": 56,
+    "gstRate": 12,
+    "hsnCode": "0405",
+    "unit": "pcs"
+  },
+  {
+    "id": "4",
+    "barcode": "8901030864811",
+    "name": "Amul Gold Full Cream Milk",
+    "price": 31,
+    "gstRate": 5,
+    "hsnCode": "0401",
+    "unit": "pkt"
+  },
+  {
+    "id": "5",
+    "barcode": "8906003010055",
+    "name": "Dabur Honey (500g)",
+    "price": 220,
+    "gstRate": 12,
+    "hsnCode": "0409",
+    "unit": "btl"
+  },
+  {
+    "id": "6",
+    "barcode": "8901396030014",
+    "name": "Tata Salt (1kg)",
+    "price": 24,
+    "gstRate": 5,
+    "hsnCode": "2501",
+    "unit": "pkt"
+  },
+  {
+    "id": "7",
+    "barcode": "8901725134029",
+    "name": "Surf Excel Easy Wash",
+    "price": 60,
+    "gstRate": 18,
+    "hsnCode": "3402",
+    "unit": "pkt"
+  },
+  {
+    "id": "8",
+    "barcode": "8901764001018",
+    "name": "Colgate Strong Teeth",
+    "price": 99,
+    "gstRate": 18,
+    "hsnCode": "3306",
+    "unit": "pcs"
+  },
+  {
+    "id": "9",
+    "barcode": "8901012370010",
+    "name": "Britannia Marie Gold",
+    "price": 35,
+    "gstRate": 5,
+    "hsnCode": "1905",
+    "unit": "pkt"
+  },
+  {
+    "id": "10",
+    "barcode": "8902102344039",
+    "name": "Haldiram Bhujia (200g)",
+    "price": 65,
+    "gstRate": 12,
+    "hsnCode": "2106",
+    "unit": "pkt"
+  }
+]
